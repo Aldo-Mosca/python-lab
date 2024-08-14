@@ -37,3 +37,5 @@ for item in info1:
     print('Name:', item["name"])
     print("id:", item['id'])
     print("attribute:", item["x"])
+
+print("=========================================")
