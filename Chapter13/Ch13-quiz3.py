@@ -19,8 +19,10 @@ while True:
 
     print("retrieving", url)
     uh = urllib.request.urlopen(url, context=ctx)
+    # data = uh.read()
+    # print('retrieved', len(data), '->', data)
     data = uh.read().decode()
-    # print('retrieved', len(data), 'characters (1st 20)->', data[0:19])
+    print('decoded', len(data), '=>', data)
 
     try:
         js = json.loads(data)
@@ -37,5 +39,5 @@ while True:
         print(data)
         break
 
-    # print("decoded \n", json.dumps(js, indent=3))
+    print("decoded \n", json.dumps(js, indent=3))
     print("plus code", js['features'][0]['properties']['plus_code'].strip())
