@@ -19,8 +19,8 @@ while True:
 
     print("retrieving", url)
     uh = urllib.request.urlopen(url, context=ctx)
-    # data = uh.read()
-    # print('retrieved', len(data), '->', data)
+    data = uh.read()
+    print('retrieved', len(data), '->', data)
     data = uh.read().decode()
     print('decoded', len(data), '=>', data)
 
